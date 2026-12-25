@@ -1,8 +1,8 @@
-# Privacy Policy: Root ↔ Telegram ↔ Discord Bridge
+# Privacy Policy: BridgerBot
 
 **Effective date:** 24 December 2026
 
-This policy covers the **Root ↔ Telegram ↔ Discord Bridge** bot for Root ("the bot"), operated by eBazarr. The bot copies messages between Root channels, Telegram groups, channels or forum topics, and Discord channels or threads that a community's admins have linked together. Root's own privacy policy covers Root itself; this page covers only the bot.
+This policy covers **BridgerBot**, a bot for Root ("the bot"), operated by eBazarr. The bot copies messages between Root channels, Telegram groups, channels or forum topics, and Discord channels or threads that a community's admins have linked together. Root's own privacy policy covers Root itself; this page covers only the bot.
 
 ## What the bot handles
 
